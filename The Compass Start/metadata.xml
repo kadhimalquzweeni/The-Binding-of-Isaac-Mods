@@ -2,7 +2,7 @@
 <metadata>
     <name>The Compass Start</name>
     <directory>the compass start</directory>
-    <description>Starts each new run with The Compass.</description>
+    <description>Start every run with The Compass. Reveals the locations of important rooms on the floor map.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
