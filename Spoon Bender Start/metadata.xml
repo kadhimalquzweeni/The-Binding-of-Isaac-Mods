@@ -2,7 +2,7 @@
 <metadata>
     <name>Spoon Bender Start</name>
     <directory>spoon bender start</directory>
-    <description>Starts each new run with Spoon Bender.</description>
+    <description>Start every run with Spoon Bender. Gives your tears a homing effect, allowing them to track enemies.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
