@@ -2,7 +2,7 @@
 <metadata>
     <name>The Ladder Start</name>
     <directory>the ladder start</directory>
-    <description>Starts each new run with The Ladder.</description>
+    <description>Start every run with The Ladder. Creates bridges over gaps, allowing you to cross otherwise inaccessible floor spaces.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
