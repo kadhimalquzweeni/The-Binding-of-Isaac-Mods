@@ -2,7 +2,7 @@
 <metadata>
     <name>Options? Start</name>
     <directory>options question mark start</directory>
-    <description>Start every run with Options?. Boss Room item rewards offer an additional choice, letting you select one item from the available pedestals.</description>
+    <description>Start every run with Options?. Whenever a room-clear reward appears, a second reward is offered. Choose one; the other disappears.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
