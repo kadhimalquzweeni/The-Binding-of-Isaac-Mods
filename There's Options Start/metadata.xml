@@ -2,7 +2,7 @@
 <metadata>
     <name>There's Options Start</name>
     <directory>there's options start</directory>
-    <description>Starts each new run with There's Options.</description>
+    <description>Start every run with There's Options. Bosses offer two item rewards instead of one; choose one and the other disappears.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
