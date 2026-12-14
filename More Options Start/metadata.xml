@@ -2,7 +2,7 @@
 <metadata>
     <name>More Options Start</name>
     <directory>more options start</directory>
-    <description>Starts each new run with the More Options collectible.</description>
+    <description>Start every run with More Options. Treasure Rooms offer three item pedestals to choose from instead of one.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
