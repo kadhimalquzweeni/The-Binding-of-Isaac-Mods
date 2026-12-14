@@ -1,7 +1,7 @@
 <metadata>
-	<name>Lucky Foot Start</name>
-	<directory>lucky foot start</directory>
-	<description>Starts each new run with Lucky Foot.</description>
-	<version>1.0</version>
-	<visibility/>
+    <name>Lucky Foot Start</name>
+    <directory>lucky foot start</directory>
+    <description>Start every run with Lucky Foot. Increases Luck, improves the odds of winning at certain chance-based machines and makes bad pills beneficial.</description>
+    <version>1.0</version>
+    <visibility/>
 </metadata>
