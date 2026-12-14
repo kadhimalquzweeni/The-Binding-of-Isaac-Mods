@@ -2,7 +2,7 @@
 <metadata>
     <name>Mom's Key Start</name>
     <directory>mom's key start</directory>
-    <description>Starts each new run with Mom's Key.</description>
+    <description>Start every run with Mom's Key. Grants two keys and improves the rewards found in chests.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
