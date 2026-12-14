@@ -2,7 +2,7 @@
 <metadata>
     <name>Wooden Spoon Start</name>
     <directory>wooden spoon start</directory>
-    <description>Starts each new run with Wooden Spoon.</description>
+    <description>Start every run with Wooden Spoon. Increases your movement speed.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
