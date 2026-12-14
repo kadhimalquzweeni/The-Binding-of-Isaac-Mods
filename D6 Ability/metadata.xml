@@ -2,7 +2,7 @@
 <metadata>
     <name>D6 Ability</name>
     <directory>d6 ability</directory>
-    <description>Press Left Ctrl or Right Ctrl to reroll all rerollable collectible pedestals in the current room. Recharges after clearing six rooms.</description>
+    <description>Press Left Ctrl or Right Ctrl to reroll all rerollable collectible pedestals in the current room. Can be used repeatedly without depleting item pools.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
