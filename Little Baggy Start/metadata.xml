@@ -2,7 +2,7 @@
 <metadata>
     <name>Little Baggy Start</name>
     <directory>little baggy start</directory>
-    <description>Starts each new run with Little Baggy.</description>
+    <description>Start every run with Little Baggy. Converts card and rune drops into pills and adds an extra pill to your consumable capacity.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
