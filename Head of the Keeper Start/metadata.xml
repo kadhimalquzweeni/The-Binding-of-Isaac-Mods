@@ -2,7 +2,7 @@
 <metadata>
     <name>Head of the Keeper Start</name>
     <directory>head of the keeper start</directory>
-    <description>Starts each new run with Head of the Keeper.</description>
+    <description>Start every run with Head of the Keeper. Your tears have a chance to drop coins when they hit enemies.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
