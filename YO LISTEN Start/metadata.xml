@@ -1,7 +1,7 @@
 <metadata>
-	<name>YO LISTEN Start</name>
-	<directory>yo listen start</directory>
-	<description>Starts each new run with the YO LISTEN! trinket.</description>
-	<version>1.0</version>
-	<visibility/>
+    <name>YO LISTEN Start</name>
+    <directory>yo listen start</directory>
+    <description>Start every run with the YO LISTEN! trinket. Helps locate secret rooms and crawl spaces by pointing you towards nearby hidden entrances.</description>
+    <version>1.0</version>
+    <visibility/>
 </metadata>
