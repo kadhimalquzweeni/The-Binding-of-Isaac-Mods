@@ -2,7 +2,7 @@
 <metadata>
     <name>PHD Start</name>
     <directory>phd start</directory>
-    <description>Starts each new run with PHD.</description>
+    <description>Start every run with PHD. Identifies pills, improves their effects and makes all pill effects positive.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
