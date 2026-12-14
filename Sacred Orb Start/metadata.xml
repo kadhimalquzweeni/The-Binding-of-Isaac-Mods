@@ -2,7 +2,7 @@
 <metadata>
     <name>Sacred Orb Start</name>
     <directory>sacred orb start</directory>
-    <description>Starts each new run with Sacred Orb.</description>
+    <description>Start every run with Sacred Orb. Prevents low-quality items from appearing and rerolls them into higher-quality collectibles.</description>
     <version>1.0</version>
     <visibility/>
 </metadata>
